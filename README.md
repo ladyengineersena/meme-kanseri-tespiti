@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 # Meme Kanseri Tespiti (Histopatoloji)  Patch Tabanlý CNN
 
 Bu depo Python (3.10+) ile geliþtirilmiþtir. Histopatoloji görüntülerinden yama (patch) çýkarýmý yapýp ResNet18 tabanlý CNN ile sýnýflandýrma saðlar.
@@ -38,3 +40,4 @@ python -c "from src.utils import predict_image; print(predict_image('path/to/ima
 
 ## Lisans
 MIT
+
